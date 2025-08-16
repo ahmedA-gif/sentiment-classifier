@@ -1,0 +1,21 @@
+/* style.css */
+/* Customize the appearance of your app */
+.stTextInput>div>div>input, .stTextArea>div>textarea {
+    border: 1px solid #4a90e2;
+    border-radius: 5px;
+}
+
+.stButton>button {
+    border: none;
+    border-radius: 5px;
+    background-color: #4a90e2;
+    color: white;
+    padding: 10px 24px;
+    transition: all 0.3s;
+}
+
+.stButton>button:hover {
+    background-color: #357abd;
+}
+
+/* Add more custom styles as needed */
